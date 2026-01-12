@@ -40,7 +40,4 @@ The system uses **SQL** for backend data management and includes features like *
 - **Data Structures:** Stack for ride history
 - **Features:** Live GPS tracking, payment processing, feedback system
 
----
-
-## **Project Structure**
 
